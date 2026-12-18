@@ -2,35 +2,35 @@
 
 ### US14 - Consulter la liste des activités
 
-![[Pasted image 20261218152645.png]]
+![Pasted image 20261218152542.png](images/dcu-liste-activites.png)
+
 ### US15 - Gestion des activités
 
-![[Pasted image 20261218152626.png]]
+![dcu-liste-activites.png](images/dcu-liste-activites.png)
 
 ### US17 - Inscription à une activité
 
-![[Pasted image 20261218152542.png]]
-
+![dcu-inscription-activite.png](images/dcu-inscription-activite.png)
 ---
 ## Diagrammes de séquence
 
 ### US14 - Consulter la liste des activités
 
-![[Pasted image 20261218152829.png]]
+![ds-liste-activite.png](images/ds-liste-activite.png)
+
 ### US15 - Gestion des activités
 
-![[Pasted image 20261218152759.png]]
+![ds-gestion-activites.png](images/ds-gestion-activites.png)
 
 ### US17 - Inscription à une activité
 
-![[Pasted image 20261218152845.png]]
-
+![ds-inscription-activite.png](images/ds-inscription-activite.png)
 ---
 ## Diagramme d'architecture
 
-![[Pasted image 20261218152921.png]]
+![da-diagramme-archi.png](images/da-diagramme-archi.png)
 
 ---
 ## Modèle de base de données
 
-![[Pasted image 20261218152951.png]]
+![mcd.png](images/mcd.png)
