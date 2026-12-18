@@ -6,7 +6,7 @@
 
 ### US15 - Gestion des activités
 
-![dcu-liste-activites.png](images/dcu-liste-activites.png)
+![dcu-gestion-activites.png](images/dcu-gestion-activites.png)
 
 ### US17 - Inscription à une activité
 
